@@ -20,3 +20,24 @@ data/generated/
 
 # Local reference documents (proposals, progress reports) - never pushed
 Documents/
+
+# Editor settings (personal)
+.vscode/
+
+# LaTeX build outputs (report sources are committed separately)
+*.aux
+*.log
+*.blg
+*.bbl
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Internal progress notes and faculty documents (kept locally, not published)
+output/
+research/progress/
+research/setup/

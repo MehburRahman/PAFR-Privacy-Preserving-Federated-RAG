@@ -67,7 +67,7 @@ The split seed is fixed at 498. Only the selected training IDs are materialized;
 
 The current checks cover reproducibility, private-seed independence of public inputs, cutoff boundaries, role and scope denials, scenario isolation, alternative evidence, checksum errors, semantic gold corruption, and accidental additions of secret fields to the attacker view.
 
-No retrieval, router, live permission gateway, disclosure budget, LLM pipeline, or privacy attack has been executed by these tools. Main-study sample sizes and operating points remain proposals in the [evaluation protocol](../research/design/evaluation_protocol.md). The [implementation record](../research/progress/pilot_implementation_2026-11-01.md) records what was actually generated and checked.
+The pilot tools only generate and validate data; routing, gates, attacks, and the final evaluation are described in the [main README](../README.md) and the [evaluation protocol](../research/design/evaluation_protocol.md).
 
 ## Full three-split dataset
 

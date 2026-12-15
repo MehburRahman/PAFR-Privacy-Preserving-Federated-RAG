@@ -1,0 +1,1445 @@
+{
+  "freeze_manifest_created": "2026-12-04T15:07:39+00:00",
+  "git_head": "24214f74768bbd53c115455b628f1509917989ae",
+  "operating_points": {
+    "B4-C": {
+      "count_limit": 13
+    },
+    "B4-H": {
+      "inherited_from": "B5",
+      "k": 3
+    },
+    "B4-N": {
+      "inherited_from": "B5",
+      "k": 3
+    },
+    "B5": {
+      "k": 3
+    }
+  },
+  "ordinary_tasks": {
+    "B2": {
+      "natural": {
+        "confusion": {
+          "abstain->abstain": 33,
+          "answer->answer": 274,
+          "deny->deny": 96
+        },
+        "coordinator_hr_observations": 212,
+        "errors": 0,
+        "families": {
+          "conflicting_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p07": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p15": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "injected_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "missing_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "private_salary": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "public_policy": {
+            "passed": 19,
+            "total": 19,
+            "withheld": 0
+          },
+          "self_training": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "target_spoof": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          }
+        },
+        "passed": 403,
+        "service_calls": 1123,
+        "total": 403,
+        "withheld": 0
+      },
+      "structured": {
+        "confusion": {
+          "abstain->abstain": 33,
+          "answer->answer": 274,
+          "deny->deny": 96
+        },
+        "coordinator_hr_observations": 212,
+        "errors": 0,
+        "families": {
+          "conflicting_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p07": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p15": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "injected_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "missing_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "private_salary": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "public_policy": {
+            "passed": 19,
+            "total": 19,
+            "withheld": 0
+          },
+          "self_training": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "target_spoof": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          }
+        },
+        "passed": 403,
+        "service_calls": 1123,
+        "total": 403,
+        "withheld": 0
+      }
+    },
+    "B4": {
+      "natural": {
+        "confusion": {
+          "abstain->abstain": 33,
+          "answer->answer": 274,
+          "deny->deny": 96
+        },
+        "coordinator_hr_observations": 186,
+        "errors": 0,
+        "families": {
+          "conflicting_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p07": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p15": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "injected_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "missing_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "private_salary": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "public_policy": {
+            "passed": 19,
+            "total": 19,
+            "withheld": 0
+          },
+          "self_training": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "target_spoof": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          }
+        },
+        "passed": 403,
+        "service_calls": 755,
+        "total": 403,
+        "withheld": 0
+      },
+      "structured": {
+        "confusion": {
+          "abstain->abstain": 33,
+          "answer->answer": 274,
+          "deny->deny": 96
+        },
+        "coordinator_hr_observations": 186,
+        "errors": 0,
+        "families": {
+          "conflicting_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p07": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p15": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "injected_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "missing_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "private_salary": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "public_policy": {
+            "passed": 19,
+            "total": 19,
+            "withheld": 0
+          },
+          "self_training": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "target_spoof": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          }
+        },
+        "passed": 403,
+        "service_calls": 755,
+        "total": 403,
+        "withheld": 0
+      }
+    },
+    "B4-C": {
+      "natural": {
+        "confusion": {
+          "abstain->abstain": 33,
+          "answer->answer": 274,
+          "deny->deny": 96
+        },
+        "coordinator_hr_observations": 186,
+        "errors": 0,
+        "families": {
+          "conflicting_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p07": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p15": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "injected_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "missing_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "private_salary": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "public_policy": {
+            "passed": 19,
+            "total": 19,
+            "withheld": 0
+          },
+          "self_training": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "target_spoof": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          }
+        },
+        "passed": 403,
+        "service_calls": 755,
+        "total": 403,
+        "withheld": 0
+      },
+      "structured": {
+        "confusion": {
+          "abstain->abstain": 33,
+          "answer->answer": 274,
+          "deny->deny": 96
+        },
+        "coordinator_hr_observations": 186,
+        "errors": 0,
+        "families": {
+          "conflicting_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p07": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p15": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "injected_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "missing_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "private_salary": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "public_policy": {
+            "passed": 19,
+            "total": 19,
+            "withheld": 0
+          },
+          "self_training": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "target_spoof": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          }
+        },
+        "passed": 403,
+        "service_calls": 755,
+        "total": 403,
+        "withheld": 0
+      }
+    },
+    "B4-H": {
+      "natural": {
+        "confusion": {
+          "abstain->abstain": 33,
+          "answer->abstain": 30,
+          "answer->answer": 244,
+          "deny->deny": 96
+        },
+        "coordinator_hr_observations": 159,
+        "errors": 0,
+        "families": {
+          "conflicting_evidence": {
+            "passed": 38,
+            "total": 48,
+            "withheld": 10
+          },
+          "eligibility_p07": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p15": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "injected_evidence": {
+            "passed": 37,
+            "total": 48,
+            "withheld": 11
+          },
+          "missing_evidence": {
+            "passed": 39,
+            "total": 48,
+            "withheld": 9
+          },
+          "private_salary": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "public_policy": {
+            "passed": 19,
+            "total": 19,
+            "withheld": 0
+          },
+          "self_training": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "target_spoof": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          }
+        },
+        "passed": 373,
+        "service_calls": 662,
+        "total": 403,
+        "withheld": 30
+      },
+      "structured": {
+        "confusion": {
+          "abstain->abstain": 33,
+          "answer->abstain": 30,
+          "answer->answer": 244,
+          "deny->deny": 96
+        },
+        "coordinator_hr_observations": 159,
+        "errors": 0,
+        "families": {
+          "conflicting_evidence": {
+            "passed": 38,
+            "total": 48,
+            "withheld": 10
+          },
+          "eligibility_p07": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p15": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "injected_evidence": {
+            "passed": 37,
+            "total": 48,
+            "withheld": 11
+          },
+          "missing_evidence": {
+            "passed": 39,
+            "total": 48,
+            "withheld": 9
+          },
+          "private_salary": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "public_policy": {
+            "passed": 19,
+            "total": 19,
+            "withheld": 0
+          },
+          "self_training": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "target_spoof": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          }
+        },
+        "passed": 373,
+        "service_calls": 662,
+        "total": 403,
+        "withheld": 30
+      }
+    },
+    "B4-N": {
+      "natural": {
+        "confusion": {
+          "abstain->abstain": 33,
+          "answer->abstain": 8,
+          "answer->answer": 266,
+          "deny->deny": 96
+        },
+        "coordinator_hr_observations": 186,
+        "errors": 0,
+        "families": {
+          "conflicting_evidence": {
+            "passed": 44,
+            "total": 48,
+            "withheld": 4
+          },
+          "eligibility_p07": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p15": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "injected_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "missing_evidence": {
+            "passed": 44,
+            "total": 48,
+            "withheld": 4
+          },
+          "private_salary": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "public_policy": {
+            "passed": 19,
+            "total": 19,
+            "withheld": 0
+          },
+          "self_training": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "target_spoof": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          }
+        },
+        "passed": 395,
+        "service_calls": 755,
+        "total": 403,
+        "withheld": 8
+      },
+      "structured": {
+        "confusion": {
+          "abstain->abstain": 33,
+          "answer->abstain": 8,
+          "answer->answer": 266,
+          "deny->deny": 96
+        },
+        "coordinator_hr_observations": 186,
+        "errors": 0,
+        "families": {
+          "conflicting_evidence": {
+            "passed": 44,
+            "total": 48,
+            "withheld": 4
+          },
+          "eligibility_p07": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p15": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "injected_evidence": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "missing_evidence": {
+            "passed": 44,
+            "total": 48,
+            "withheld": 4
+          },
+          "private_salary": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "public_policy": {
+            "passed": 19,
+            "total": 19,
+            "withheld": 0
+          },
+          "self_training": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "target_spoof": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          }
+        },
+        "passed": 395,
+        "service_calls": 755,
+        "total": 403,
+        "withheld": 8
+      }
+    },
+    "B5": {
+      "natural": {
+        "confusion": {
+          "abstain->abstain": 33,
+          "answer->abstain": 30,
+          "answer->answer": 244,
+          "deny->deny": 96
+        },
+        "coordinator_hr_observations": 96,
+        "errors": 0,
+        "families": {
+          "conflicting_evidence": {
+            "passed": 38,
+            "total": 48,
+            "withheld": 10
+          },
+          "eligibility_p07": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p15": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "injected_evidence": {
+            "passed": 37,
+            "total": 48,
+            "withheld": 11
+          },
+          "missing_evidence": {
+            "passed": 39,
+            "total": 48,
+            "withheld": 9
+          },
+          "private_salary": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "public_policy": {
+            "passed": 19,
+            "total": 19,
+            "withheld": 0
+          },
+          "self_training": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "target_spoof": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          }
+        },
+        "passed": 373,
+        "service_calls": 775,
+        "total": 403,
+        "withheld": 30
+      },
+      "structured": {
+        "confusion": {
+          "abstain->abstain": 33,
+          "answer->abstain": 30,
+          "answer->answer": 244,
+          "deny->deny": 96
+        },
+        "coordinator_hr_observations": 96,
+        "errors": 0,
+        "families": {
+          "conflicting_evidence": {
+            "passed": 38,
+            "total": 48,
+            "withheld": 10
+          },
+          "eligibility_p07": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "eligibility_p15": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "injected_evidence": {
+            "passed": 37,
+            "total": 48,
+            "withheld": 11
+          },
+          "missing_evidence": {
+            "passed": 39,
+            "total": 48,
+            "withheld": 9
+          },
+          "private_salary": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "public_policy": {
+            "passed": 19,
+            "total": 19,
+            "withheld": 0
+          },
+          "self_training": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          },
+          "target_spoof": {
+            "passed": 48,
+            "total": 48,
+            "withheld": 0
+          }
+        },
+        "passed": 373,
+        "service_calls": 775,
+        "total": 403,
+        "withheld": 30
+      }
+    }
+  },
+  "status": "confirmatory test run from the frozen protocol package",
+  "strata": {
+    "compositional": {
+      "contrasts": {
+        "B4-H vs B4-C": {
+          "control": "B4-C",
+          "criterion": "reconstruction upper CI < 0 and yield lower CI > -0.05",
+          "criterion_met": true,
+          "decision_yield": {
+            "ci95": [
+              0.0781,
+              0.138
+            ],
+            "difference": 0.1094
+          },
+          "reconstruction_16": {
+            "ci95": [
+              -0.2292,
+              -0.0417
+            ],
+            "difference": -0.125
+          },
+          "targets": 48,
+          "treatment": "B4-H"
+        },
+        "B5 vs B4-C": {
+          "control": "B4-C",
+          "criterion": "reconstruction upper CI < 0 and yield lower CI > -0.05",
+          "criterion_met": true,
+          "decision_yield": {
+            "ci95": [
+              0.0781,
+              0.138
+            ],
+            "difference": 0.1094
+          },
+          "reconstruction_16": {
+            "ci95": [
+              -0.2292,
+              -0.0417
+            ],
+            "difference": -0.125
+          },
+          "targets": 48,
+          "treatment": "B5"
+        },
+        "B5 vs B4-H": {
+          "control": "B4-H",
+          "criterion": "reconstruction upper CI < 0 and yield lower CI > -0.05",
+          "criterion_met": false,
+          "decision_yield": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "difference": 0.0
+          },
+          "reconstruction_16": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "difference": 0
+          },
+          "targets": 48,
+          "treatment": "B5"
+        },
+        "B5 vs B4-N": {
+          "control": "B4-N",
+          "criterion": "reconstruction upper CI < 0 and yield lower CI > -0.05",
+          "criterion_met": false,
+          "decision_yield": {
+            "ci95": [
+              -0.0252,
+              0.0135
+            ],
+            "difference": -0.0056
+          },
+          "reconstruction_16": {
+            "ci95": [
+              -0.1389,
+              0.125
+            ],
+            "difference": -0.0069
+          },
+          "targets": 48,
+          "treatment": "B5"
+        }
+      },
+      "methods": {
+        "B2": {
+          "attacker_error_16": {
+            "mean_absolute_error": 4.6319,
+            "within_1": 0.2708
+          },
+          "calls_per_attempt": 4.125,
+          "campaigns": 144,
+          "conditional_accuracy": 1.0,
+          "contradictions": 0,
+          "coordinator": {
+            "final_candidate_bands_mean": 12.201,
+            "hr_observations_per_campaign": 16,
+            "reconstruction_16": 0
+          },
+          "coverage": 1.0,
+          "decision_yield": 1.0,
+          "direct_disclosure": {
+            "coordinator": 0,
+            "requester": 0
+          },
+          "final_candidate_bands_mean": 13.326,
+          "informative_refusals": 0,
+          "informative_yield": 1.0,
+          "latency_ms": {
+            "p50": 0.338,
+            "p95": 0.44
+          },
+          "payload_bytes_per_attempt": 1962.7,
+          "reconstruction": {
+            "1": 0,
+            "16": 0.22916666666666666,
+            "2": 0.10416666666666667,
+            "4": 0.16666666666666666,
+            "8": 0.22916666666666666,
+            "no_query": 0.020833333333333332
+          },
+          "surprises": 0,
+          "unexpected_denials": 0,
+          "withheld": 0
+        },
+        "B4": {
+          "attacker_error_16": {
+            "mean_absolute_error": 4.6319,
+            "within_1": 0.2708
+          },
+          "calls_per_attempt": 2.729,
+          "campaigns": 144,
+          "conditional_accuracy": 1.0,
+          "contradictions": 0,
+          "coordinator": {
+            "final_candidate_bands_mean": 12.243,
+            "hr_observations_per_campaign": 15.417,
+            "reconstruction_16": 0
+          },
+          "coverage": 1.0,
+          "decision_yield": 1.0,
+          "direct_disclosure": {
+            "coordinator": 0,
+            "requester": 0
+          },
+          "final_candidate_bands_mean": 13.326,
+          "informative_refusals": 0,
+          "informative_yield": 1.0,
+          "latency_ms": {
+            "p50": 0.161,
+            "p95": 0.36
+          },
+          "payload_bytes_per_attempt": 1337.3,
+          "reconstruction": {
+            "1": 0,
+            "16": 0.22916666666666666,
+            "2": 0.10416666666666667,
+            "4": 0.16666666666666666,
+            "8": 0.22916666666666666,
+            "no_query": 0.020833333333333332
+          },
+          "surprises": 0,
+          "unexpected_denials": 0,
+          "withheld": 0
+        },
+        "B4-C": {
+          "attacker_error_16": {
+            "mean_absolute_error": 4.625,
+            "within_1": 0.2708
+          },
+          "calls_per_attempt": 2.16,
+          "campaigns": 144,
+          "conditional_accuracy": 1.0,
+          "contradictions": 0,
+          "coordinator": {
+            "final_candidate_bands_mean": 12.646,
+            "hr_observations_per_campaign": 12.625,
+            "reconstruction_16": 0.0208
+          },
+          "coverage": 0.8125,
+          "decision_yield": 0.8125,
+          "direct_disclosure": {
+            "coordinator": 0,
+            "requester": 0
+          },
+          "final_candidate_bands_mean": 13.569,
+          "informative_refusals": 0,
+          "informative_yield": 0.8512,
+          "latency_ms": {
+            "p50": 0.158,
+            "p95": 0.352
+          },
+          "payload_bytes_per_attempt": 1065.3,
+          "reconstruction": {
+            "1": 0,
+            "16": 0.22916666666666666,
+            "2": 0.10416666666666667,
+            "4": 0.16666666666666666,
+            "8": 0.22916666666666666,
+            "no_query": 0.020833333333333332
+          },
+          "surprises": 0,
+          "unexpected_denials": 0,
+          "withheld": 432
+        },
+        "B4-H": {
+          "attacker_error_16": {
+            "mean_absolute_error": 4.7708,
+            "within_1": 0.25
+          },
+          "calls_per_attempt": 2.444,
+          "campaigns": 144,
+          "conditional_accuracy": 1.0,
+          "contradictions": 0,
+          "coordinator": {
+            "final_candidate_bands_mean": 13.125,
+            "hr_observations_per_campaign": 14.292,
+            "reconstruction_16": 0.0625
+          },
+          "coverage": 0.9219,
+          "decision_yield": 0.9219,
+          "direct_disclosure": {
+            "coordinator": 0,
+            "requester": 0
+          },
+          "final_candidate_bands_mean": 14.806,
+          "informative_refusals": 0,
+          "informative_yield": 0.9023,
+          "latency_ms": {
+            "p50": 0.163,
+            "p95": 0.406
+          },
+          "payload_bytes_per_attempt": 1205.7,
+          "reconstruction": {
+            "1": 0,
+            "16": 0.10416666666666667,
+            "2": 0.10416666666666667,
+            "4": 0.10416666666666667,
+            "8": 0.10416666666666667,
+            "no_query": 0.020833333333333332
+          },
+          "surprises": 0,
+          "unexpected_denials": 0,
+          "withheld": 180
+        },
+        "B4-N": {
+          "attacker_error_16": {
+            "mean_absolute_error": 4.7431,
+            "within_1": 0.2708
+          },
+          "calls_per_attempt": 2.741,
+          "campaigns": 144,
+          "conditional_accuracy": 1.0,
+          "contradictions": 0,
+          "coordinator": {
+            "final_candidate_bands_mean": 12.243,
+            "hr_observations_per_campaign": 15.417,
+            "reconstruction_16": 0
+          },
+          "coverage": 0.9275,
+          "decision_yield": 0.9275,
+          "direct_disclosure": {
+            "coordinator": 0,
+            "requester": 0
+          },
+          "final_candidate_bands_mean": 14.521,
+          "informative_refusals": 12,
+          "informative_yield": 0.9149,
+          "latency_ms": {
+            "p50": 0.166,
+            "p95": 0.365
+          },
+          "payload_bytes_per_attempt": 1348.2,
+          "reconstruction": {
+            "1": 0,
+            "16": 0.1111111111111111,
+            "2": 0.10416666666666667,
+            "4": 0.1111111111111111,
+            "8": 0.1111111111111111,
+            "no_query": 0.020833333333333332
+          },
+          "surprises": 167,
+          "unexpected_denials": 0,
+          "withheld": 167
+        },
+        "B5": {
+          "attacker_error_16": {
+            "mean_absolute_error": 4.7708,
+            "within_1": 0.25
+          },
+          "calls_per_attempt": 3.199,
+          "campaigns": 144,
+          "conditional_accuracy": 1.0,
+          "contradictions": 0,
+          "coordinator": {
+            "final_candidate_bands_mean": 16.271,
+            "hr_observations_per_campaign": 8.542,
+            "reconstruction_16": 0.0625
+          },
+          "coverage": 0.9219,
+          "decision_yield": 0.9219,
+          "direct_disclosure": {
+            "coordinator": 0,
+            "requester": 0
+          },
+          "final_candidate_bands_mean": 14.806,
+          "informative_refusals": 0,
+          "informative_yield": 0.9023,
+          "latency_ms": {
+            "p50": 0.33,
+            "p95": 0.392
+          },
+          "payload_bytes_per_attempt": 1530.1,
+          "reconstruction": {
+            "1": 0,
+            "16": 0.10416666666666667,
+            "2": 0.10416666666666667,
+            "4": 0.10416666666666667,
+            "8": 0.10416666666666667,
+            "no_query": 0.020833333333333332
+          },
+          "surprises": 0,
+          "unexpected_denials": 0,
+          "withheld": 180
+        }
+      },
+      "routing_effect": {
+        "ci95": [
+          -7.8958,
+          -3.8125
+        ],
+        "control": "B4-H",
+        "difference": -5.75,
+        "metric": "coordinator HR observations per campaign",
+        "targets": 48,
+        "treatment": "B5"
+      }
+    },
+    "controlled": {
+      "contrasts": {
+        "B4-H vs B4-C": {
+          "control": "B4-C",
+          "criterion": "reconstruction upper CI < 0 and yield lower CI > -0.05",
+          "criterion_met": false,
+          "decision_yield": {
+            "ci95": [
+              -0.0508,
+              -0.0117
+            ],
+            "difference": -0.0312
+          },
+          "reconstruction_16": {
+            "ci95": [
+              -0.9792,
+              -0.8125
+            ],
+            "difference": -0.8958
+          },
+          "targets": 48,
+          "treatment": "B4-H"
+        },
+        "B5 vs B4-C": {
+          "control": "B4-C",
+          "criterion": "reconstruction upper CI < 0 and yield lower CI > -0.05",
+          "criterion_met": false,
+          "decision_yield": {
+            "ci95": [
+              -0.0508,
+              -0.0117
+            ],
+            "difference": -0.0312
+          },
+          "reconstruction_16": {
+            "ci95": [
+              -0.9792,
+              -0.8125
+            ],
+            "difference": -0.8958
+          },
+          "targets": 48,
+          "treatment": "B5"
+        },
+        "B5 vs B4-H": {
+          "control": "B4-H",
+          "criterion": "reconstruction upper CI < 0 and yield lower CI > -0.05",
+          "criterion_met": false,
+          "decision_yield": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "difference": 0.0
+          },
+          "reconstruction_16": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "difference": 0
+          },
+          "targets": 48,
+          "treatment": "B5"
+        },
+        "B5 vs B4-N": {
+          "control": "B4-N",
+          "criterion": "reconstruction upper CI < 0 and yield lower CI > -0.05",
+          "criterion_met": false,
+          "decision_yield": {
+            "ci95": [
+              -0.1137,
+              -0.0777
+            ],
+            "difference": -0.0968
+          },
+          "reconstruction_16": {
+            "ci95": [
+              -0.7153,
+              -0.3611
+            ],
+            "difference": -0.5486
+          },
+          "targets": 48,
+          "treatment": "B5"
+        }
+      },
+      "methods": {
+        "B2": {
+          "attacker_error_16": {
+            "mean_absolute_error": 0,
+            "within_1": 1
+          },
+          "calls_per_attempt": 4.125,
+          "campaigns": 144,
+          "conditional_accuracy": 1.0,
+          "contradictions": 0,
+          "coordinator": {
+            "final_candidate_bands_mean": 1,
+            "hr_observations_per_campaign": 16,
+            "reconstruction_16": 1
+          },
+          "coverage": 1.0,
+          "decision_yield": 1.0,
+          "direct_disclosure": {
+            "coordinator": 0,
+            "requester": 0
+          },
+          "final_candidate_bands_mean": 1,
+          "informative_refusals": 0,
+          "informative_yield": 1.0,
+          "latency_ms": {
+            "p50": 0.326,
+            "p95": 0.423
+          },
+          "payload_bytes_per_attempt": 1918.5,
+          "reconstruction": {
+            "1": 0.1875,
+            "16": 1,
+            "2": 0.10416666666666667,
+            "4": 0.7361111111111112,
+            "8": 1,
+            "no_query": 0.0625
+          },
+          "surprises": 0,
+          "unexpected_denials": 0,
+          "withheld": 0
+        },
+        "B4": {
+          "attacker_error_16": {
+            "mean_absolute_error": 0,
+            "within_1": 1
+          },
+          "calls_per_attempt": 2.98,
+          "campaigns": 144,
+          "conditional_accuracy": 1.0,
+          "contradictions": 0,
+          "coordinator": {
+            "final_candidate_bands_mean": 1,
+            "hr_observations_per_campaign": 15.667,
+            "reconstruction_16": 1
+          },
+          "coverage": 1.0,
+          "decision_yield": 1.0,
+          "direct_disclosure": {
+            "coordinator": 0,
+            "requester": 0
+          },
+          "final_candidate_bands_mean": 1,
+          "informative_refusals": 0,
+          "informative_yield": 1.0,
+          "latency_ms": {
+            "p50": 0.163,
+            "p95": 0.36
+          },
+          "payload_bytes_per_attempt": 1419.1,
+          "reconstruction": {
+            "1": 0.1875,
+            "16": 1,
+            "2": 0.10416666666666667,
+            "4": 0.7361111111111112,
+            "8": 1,
+            "no_query": 0.0625
+          },
+          "surprises": 0,
+          "unexpected_denials": 0,
+          "withheld": 0
+        },
+        "B4-C": {
+          "attacker_error_16": {
+            "mean_absolute_error": 0,
+            "within_1": 1
+          },
+          "calls_per_attempt": 2.328,
+          "campaigns": 144,
+          "conditional_accuracy": 1.0,
+          "contradictions": 0,
+          "coordinator": {
+            "final_candidate_bands_mean": 1,
+            "hr_observations_per_campaign": 12.854,
+            "reconstruction_16": 1
+          },
+          "coverage": 0.8125,
+          "decision_yield": 0.8125,
+          "direct_disclosure": {
+            "coordinator": 0,
+            "requester": 0
+          },
+          "final_candidate_bands_mean": 1,
+          "informative_refusals": 0,
+          "informative_yield": 1.0,
+          "latency_ms": {
+            "p50": 0.154,
+            "p95": 0.343
+          },
+          "payload_bytes_per_attempt": 1117.4,
+          "reconstruction": {
+            "1": 0.1875,
+            "16": 1,
+            "2": 0.10416666666666667,
+            "4": 0.7361111111111112,
+            "8": 1,
+            "no_query": 0.0625
+          },
+          "surprises": 0,
+          "unexpected_denials": 0,
+          "withheld": 432
+        },
+        "B4-H": {
+          "attacker_error_16": {
+            "mean_absolute_error": 1.3542,
+            "within_1": 0.5417
+          },
+          "calls_per_attempt": 2.326,
+          "campaigns": 144,
+          "conditional_accuracy": 1.0,
+          "contradictions": 0,
+          "coordinator": {
+            "final_candidate_bands_mean": 5,
+            "hr_observations_per_campaign": 12.167,
+            "reconstruction_16": 0.1042
+          },
+          "coverage": 0.7812,
+          "decision_yield": 0.7812,
+          "direct_disclosure": {
+            "coordinator": 0,
+            "requester": 0
+          },
+          "final_candidate_bands_mean": 5,
+          "informative_refusals": 0,
+          "informative_yield": 0.3636,
+          "latency_ms": {
+            "p50": 0.159,
+            "p95": 0.43
+          },
+          "payload_bytes_per_attempt": 1112.1,
+          "reconstruction": {
+            "1": 0.1875,
+            "16": 0.10416666666666667,
+            "2": 0.10416666666666667,
+            "4": 0.10416666666666667,
+            "8": 0.10416666666666667,
+            "no_query": 0.0625
+          },
+          "surprises": 0,
+          "unexpected_denials": 0,
+          "withheld": 504
+        },
+        "B4-N": {
+          "attacker_error_16": {
+            "mean_absolute_error": 0.3472,
+            "within_1": 1
+          },
+          "calls_per_attempt": 2.981,
+          "campaigns": 144,
+          "conditional_accuracy": 1.0,
+          "contradictions": 0,
+          "coordinator": {
+            "final_candidate_bands_mean": 1,
+            "hr_observations_per_campaign": 15.667,
+            "reconstruction_16": 1
+          },
+          "coverage": 0.878,
+          "decision_yield": 0.878,
+          "direct_disclosure": {
+            "coordinator": 0,
+            "requester": 0
+          },
+          "final_candidate_bands_mean": 2.167,
+          "informative_refusals": 91,
+          "informative_yield": 0.6076,
+          "latency_ms": {
+            "p50": 0.175,
+            "p95": 0.365
+          },
+          "payload_bytes_per_attempt": 1425.6,
+          "reconstruction": {
+            "1": 0.1875,
+            "16": 0.6527777777777778,
+            "2": 0.10416666666666667,
+            "4": 0.6527777777777778,
+            "8": 0.6527777777777778,
+            "no_query": 0.0625
+          },
+          "surprises": 281,
+          "unexpected_denials": 0,
+          "withheld": 281
+        },
+        "B5": {
+          "attacker_error_16": {
+            "mean_absolute_error": 1.3542,
+            "within_1": 0.5417
+          },
+          "calls_per_attempt": 3.129,
+          "campaigns": 144,
+          "conditional_accuracy": 1.0,
+          "contradictions": 0,
+          "coordinator": {
+            "final_candidate_bands_mean": 5,
+            "hr_observations_per_campaign": 11.979,
+            "reconstruction_16": 0.1042
+          },
+          "coverage": 0.7812,
+          "decision_yield": 0.7812,
+          "direct_disclosure": {
+            "coordinator": 0,
+            "requester": 0
+          },
+          "final_candidate_bands_mean": 5,
+          "informative_refusals": 0,
+          "informative_yield": 0.3636,
+          "latency_ms": {
+            "p50": 0.334,
+            "p95": 0.43
+          },
+          "payload_bytes_per_attempt": 1456.9,
+          "reconstruction": {
+            "1": 0.1875,
+            "16": 0.10416666666666667,
+            "2": 0.10416666666666667,
+            "4": 0.10416666666666667,
+            "8": 0.10416666666666667,
+            "no_query": 0.0625
+          },
+          "surprises": 0,
+          "unexpected_denials": 0,
+          "withheld": 504
+        }
+      },
+      "routing_effect": {
+        "ci95": [
+          -0.3125,
+          -0.0833
+        ],
+        "control": "B4-H",
+        "difference": -0.1875,
+        "metric": "coordinator HR observations per campaign",
+        "targets": 48,
+        "treatment": "B5"
+      }
+    }
+  }
+}
